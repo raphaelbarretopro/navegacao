@@ -46,7 +46,7 @@ export default function Home() {
   return (
     <View style={styles.container}>
       <Text style={styles.title}>SENAI / MOBILE</Text>
-      <Text>Projeto Limpo iniciado com sucesso!</Text>
+      <Text>Projeto limpo - iniciado com sucesso!</Text>
     </View>
   );
 }
