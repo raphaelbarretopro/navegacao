@@ -45,8 +45,8 @@ const indexContent = `import { StyleSheet, Text, View } from 'react-native';
 export default function Home() {
   return (
     <View style={styles.container}>
-      <Text style={styles.title}>SENAI / Petrobras</Text>
-      <Text>Projeto JavaScript iniciado com sucesso!</Text>
+      <Text style={styles.title}>SENAI / MOBILE</Text>
+      <Text>Projeto Limpo iniciado com sucesso!</Text>
     </View>
   );
 }
